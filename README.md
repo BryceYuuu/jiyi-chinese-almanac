@@ -139,3 +139,7 @@ If this project helps you, consider sponsoring to support ongoing maintenance.
 
 - [GitHub Sponsors](https://github.com/sponsors/BryceYuuu): card / PayPal
 - [爱发电 Afdian](https://afdian.com/a/bryce): 微信 / 支付宝 (WeChat Pay / Alipay)
+
+## Author / 作者
+
+Created by **Bryce Yu (野生Bryce)** · [GitHub](https://github.com/BryceYuuu) · [YouTube](https://www.youtube.com/@humanpatch3)
